@@ -42,7 +42,7 @@ elementsToReveal.forEach((el) => observer.observe(el));
 
 
 // --- LÓGICA DO WHATSAPP ---
-const seuNumeroDeWhatsapp = '5515999998888'; // <-- TROQUE PELO SEU NÚMERO
+const seuNumeroDeWhatsapp = '5515997059091'; // <-- TROQUE PELO SEU NÚMERO
 
 document.body.addEventListener('click', (event) => {
   const link = event.target.closest('a');
