@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==============================================
+  NOSSO NOVO DESIGN SYSTEM
+  ==============================================
+*/
+
+/* Animação do Fundo Aurora (Brilhante) */
+@keyframes aurora {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+/* Animação para os elementos que surgem */
+@keyframes fade-in-scroll {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .bg-aurora {
+    background: linear-gradient(-45deg, #f8fafc, #eef2f5, #e0e7ff, #f0f9ff);
+    background-size: 400% 400%;
+    animation: aurora 20s ease infinite;
+  }
+  
+  /* Classes para a animação de scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

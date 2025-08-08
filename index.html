@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Selva Urbana - Vida em cada Folha</title>
+    
+    <link rel="stylesheet" href="./style.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://fav.farm/🪴" />
+</head>
+<body class="bg-aurora text-gray-800 font-sans overflow-x-hidden">
+
+    <header class="bg-white/80 backdrop-blur-sm shadow-sm fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-gray-800">Minha Selva Urbana 🪴</a>
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="#novidades" class="hover:text-green-700 transition-colors duration-300">Novidades</a></li>
+                <li><a href="#catalogo" class="hover:text-green-700 transition-colors duration-300">Catálogo</a></li>
+                <li><a href="#contato" class="hover:text-green-700 transition-colors duration-300">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative h-screen flex items-center justify-center text-center text-white px-6">
+            <div class="absolute inset-0 bg-black/60"></div>
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://wallpapers.com/images/hd/different-green-leaves-plant-4k-desktop-wcfnrf99bahxrcl3.jpg');"></div>
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight drop-shadow-lg bg-gradient-to-r from-green-300 to-teal-400 bg-clip-text text-transparent">Sua casa mais verde, um vaso de cada vez.</h1>
+                <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto drop-shadow-md text-gray-200">Plantas selecionadas para transformar seu ambiente. Fale conosco e peça a sua!</p>
+                <a href="#" data-nome-planta="gostaria de conhecer o catálogo" class="btn-whatsapp mt-8 inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform duration-300 hover:scale-110">Peça pelo WhatsApp</a>
+            </div>
+        </section>
+
+        <section id="novidades" class="py-16 md:py-24 bg-white/50 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12 reveal">Novidades da Semana</h2>
+                <div class="swiper">
+                    <div class="swiper-wrapper py-8">
+                        <div class="swiper-slide card-planta bg-white rounded-lg shadow-lg overflow-hidden group">
+                            <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?q=80&w=2874&auto=format&fit=crop" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold">Monstera Deliciosa</h3>
+                                <p class="text-lg font-semibold text-green-700 mt-1">R$ 89,90</p>
+                                <a href="#" class="btn-whatsapp w-full block text-center mt-4 bg-gray-800 text-white py-2 px-4 rounded-md font-semibold transition-colors duration-300 group-hover:bg-green-600">Comprar via WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide card-planta bg-white rounded-lg shadow-lg overflow-hidden group">
+                            <img src="https://cdn.awsli.com.br/2500x2500/1112/1112786/produto/53378674/3b9dc65dc5.jpg" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold">Jiboia</h3>
+                                <p class="text-lg font-semibold text-green-700 mt-1">R$ 49,90</p>
+                                <a href="#" class="btn-whatsapp w-full block text-center mt-4 bg-gray-800 text-white py-2 px-4 rounded-md font-semibold transition-colors duration-300 group-hover:bg-green-600">Comprar via WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide card-planta bg-white rounded-lg shadow-lg overflow-hidden group">
+                            <img src="https://acdn-us.mitiendanube.com/stores/002/168/613/products/zamioculca-grande-21-5cc9dd37617234f3a516529943293215-1024-1024.png" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold">Zamioculca</h3>
+                                <p class="text-lg font-semibold text-green-700 mt-1">R$ 69,90</p>
+                                <a href="#" class="btn-whatsapp w-full block text-center mt-4 bg-gray-800 text-white py-2 px-4 rounded-md font-semibold transition-colors duration-300 group-hover:bg-green-600">Comprar via WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide card-planta bg-white rounded-lg shadow-lg overflow-hidden group">
+                            <img src="https://images.pexels.com/photos/1084188/pexels-photo-1084188.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold">Ficus Lyrata</h3>
+                                <p class="text-lg font-semibold text-green-700 mt-1">R$ 129,90</p>
+                                <a href="#" class="btn-whatsapp w-full block text-center mt-4 bg-gray-800 text-white py-2 px-4 rounded-md font-semibold transition-colors duration-300 group-hover:bg-green-600">Comprar via WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev text-green-600"></div>
+                    <div class="swiper-button-next text-green-600"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="destaques" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12 reveal">Por que nos escolher?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center reveal">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto text-green-600 mb-4 transition-transform duration-300 group-hover:scale-110" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.062 12.062 0 006 12.039c0 5.518 4.28 9.948 9.71 9.948 2.012 0 3.89-.607 5.378-1.657L21 21m-2.382-4.175A11.955 11.955 0 0112 17.056c-2.484 0-4.782-.942-6.55-2.525" />
+                        </svg>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Plantas de Alta Qualidade</h3>
+                        <p class="text-gray-600">No mercado há anos, garantimos plantas saudáveis e vibrantes para o seu lar.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center reveal" style="animation-delay: 200ms;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto text-green-600 mb-4 transition-transform duration-300 group-hover:scale-110" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Envio Rápido e Seguro</h3>
+                        <p class="text-gray-600">Entregamos com agilidade em Sorocaba e região, garantindo que suas plantas cheguem em perfeito estado.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center reveal" style="animation-delay: 400ms;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto text-green-600 mb-4 transition-transform duration-300 group-hover:scale-110" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Atendimento Personalizado</h3>
+                        <p class="text-gray-600">Oferecemos consultoria para ajudar você a escolher a planta ideal para o seu espaço.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="py-16 md:py-24">
+            </section>
+    </main>
+
+    <footer id="contato" class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Minha Selva Urbana. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="#" data-nome-planta="gostaria de ajuda" class="btn-whatsapp fixed bottom-6 right-6 bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center shadow-lg transform transition-transform duration-300 hover:scale-110">
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.269.655 4.505 1.905 6.431l-1.287 4.705 4.752-1.249z"/></svg>
+    </a>
+    
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
